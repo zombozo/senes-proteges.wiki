@@ -2,7 +2,7 @@ Welcome to the senes-proteges wiki!
 
 en esta wiki documentaremos el proceso de creation del proyecto senes-salutem-proteges, 
 
-PROYECTO
+# PROYECTO
 El asilo de ancianos Nueva Vida, Lo ha contratado a usted como Ingeniero en Sistemas
 para que desarrolle e implemente un software para gestionar las operaciones del asilo y
 llevar el registro de cada uno de sus internos.
