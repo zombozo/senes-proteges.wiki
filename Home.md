@@ -26,10 +26,9 @@ el día de entrega es el día del examen oral del área de Análisis, Diseño y 
 
 ## modulos:
 ### Módulo de Reportes.
-El sistema debe de generar informes estadísticos, de los costos de cada citapor
-paciente, este debe de incluir exámenes de laboratorio y medicamentos.
-*  Reporte de Análisis médicos por paciente donde pueda ver su ficha médica. Porque
-* fue recluido y medicamento.
+El sistema debe de generar informes estadísticos, de:
+* Los costos de cada citapor paciente, este debe de incluir exámenes de laboratorio y medicamentos.
+*  Reporte de Análisis médicos por paciente donde pueda ver su ficha médica. Porque fue recluido y medicamento.
 * Reporte de cobros por paciente por rango de fecha (incluir gastos médicos como detalle)
 * Reporte de pagos a la fundación
 * Reporte de Entradas donaciones y cobros
